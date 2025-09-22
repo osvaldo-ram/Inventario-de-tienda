@@ -37,7 +37,7 @@ De esta forma, puedo comparar ambos algoritmos y justificar su uso en diferentes
 
 El algoritmo Selection Sort tiene complejidad O(n²) en el mejor, promedio y peor caso. El tiempo de ejecución crece de manera cuadrática conforme aumenta el número de productos en el inventario, por lo que solo resulta práctico para listas pequeñas.
 
-En cambio, Merge Sort tiene una complejidad de O(n log n) en promedio y en el peor caso. Gracias a su estrategia de dividir y combinar, permite ordenar listas grandes de manera más eficiente y, al ser estable, conserva el orden relativo de los productos con el mismo valor en un campo.
+Merge Sort tiene complejidad de O(n log n) en promedio y en el peor caso. Gracias a su estrategia de dividir y combinar, permite ordenar listas grandes de manera más eficiente y, al ser estable, conserva el orden relativo de los productos con el mismo valor en un campo.
 
 Selection Sort me sirve como referencia didáctica y para pruebas iniciales, mientras que Merge Sort es la opción para manejar el inventario completo con un desempeño aceptable.
 
